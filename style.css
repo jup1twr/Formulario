@@ -1,0 +1,85 @@
+    body {
+        font-family: 'Helvetica, Arial,sans-serif'; /*font-family é para trocar a fonte exibida*/
+        color: black; /*para trocar a cor da fonte*/
+        background-image:url(backimage.png); /*colocar imagem de fundo*/
+        background-repeat: no-repeat; /*para não repetir a imagem de fundo várias vezes*/
+        background-position: auto; /*para ajustar a posição do fundo*/
+        background-size: cover; /*para ajustar o tamanho do fundo*/
+        }
+
+    form {
+        width: 300px; /*mudar a largura do elemento*/
+        padding: 20px; /*espaço entre o conteúdo e a borda*/
+        border: 1px transparent #000000; /*borda: tamanho e cor*/
+        border-radius: 8px; /*arredondar borda*/
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 2px; /*espaçamento entre campos*/
+
+        /* efeito de vidro/borrado */
+         background: rgba(33, 109, 180, 0.2);
+         backdrop-filter: blur(10px);
+         -webkit-backdrop-filter: blur(10px);
+         border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+
+    label /*label = legenda*/{
+        font-weight: bold;
+        display: block; /*faz o elemento ocupar toda a largura disponível*/
+        margin-top: 10px;
+        }
+
+    .caixa {
+        margin: 0;
+        display: flex; /*como vai renderizar nos disp, define o elemento como flexível*/
+        justify-content: center; /*alinhar os elementos filhos na direção do eixo principal*/
+        align-items: center; /*alinhar os elementos filhos ao longo do eixo transversal*/
+        height: 100vh; /*o elemento vai ocupar 100% da altura da janela do navegador*/
+        flex-direction: column; /*define a direção do eixo principal*/
+        border-radius: 15px; /*arredonda as bordas*/
+        }
+
+    input [type="text"], input [type="email"], input [type='tel'], textarea {
+        width: 100%;
+        padding: 6px;
+        margin-top: 4px;
+        box-sizing: border-box;
+        border-radius: 4px;
+        border: 1px solid #bbb;
+        }
+
+    button {
+        margin-top: 15px; 
+        padding: 8px 12px;
+        background-color: #2980b9; /*cor antes de passar o cursor*/
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        align-self: center;
+        }
+    button:hover { /*para mudar a cor da caixa quando passa o cursor em cima*/
+        background-color: #1c5880; /*cor depois de passar o cursor*/
+        font-style: bold;
+             }
+    button::after {
+        content: '';
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 5px;
+        height: 5px;
+        background: rgba(255, 255, 255, 0.5);
+        opacity: 0;
+        border-radius: 100%;
+                }
+     h1 {
+        font-size: 35px; /*tamanho da fonte*/
+        color: black;
+        padding: 15px;
+        border-radius: 8px;
+        border-left: 5px solid #4c93af;
+         }
